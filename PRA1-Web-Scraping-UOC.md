@@ -1,7 +1,5 @@
 Welcome to the PRA1-Web-Scraping-UOC wiki!
 
-Welcome to the PRA1-Web-Scraping-UOC wiki!
-
 Está PRA1 ha sido realizada por Carlos Alonso Cabrera.
 
 A continuación se describen brevemente los archivos contenidos en la práctica:
